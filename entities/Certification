@@ -1,0 +1,57 @@
+{
+  "name": "Certification",
+  "type": "object",
+  "properties": {
+    "partner_id": {
+      "type": "string"
+    },
+    "partner_name": {
+      "type": "string"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Team member email"
+    },
+    "user_name": {
+      "type": "string"
+    },
+    "certification_name": {
+      "type": "string"
+    },
+    "certification_type": {
+      "type": "string",
+      "enum": [
+        "Sales",
+        "Technical",
+        "Implementation",
+        "Support"
+      ],
+      "default": "Sales"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Not Started",
+        "In Progress",
+        "Completed",
+        "Expired"
+      ],
+      "default": "Not Started"
+    },
+    "completion_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "expiration_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "score": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "partner_id",
+    "certification_name"
+  ]
+}

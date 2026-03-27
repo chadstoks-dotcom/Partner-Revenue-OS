@@ -1,0 +1,89 @@
+{
+  "name": "Lead",
+  "type": "object",
+  "properties": {
+    "company_name": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "contact_name": {
+      "type": "string",
+      "description": "Primary contact name"
+    },
+    "contact_email": {
+      "type": "string",
+      "description": "Contact email"
+    },
+    "contact_phone": {
+      "type": "string",
+      "description": "Contact phone"
+    },
+    "industry_vertical": {
+      "type": "string",
+      "enum": [
+        "Construction",
+        "Healthcare",
+        "Government",
+        "Retail",
+        "Aviation",
+        "Other"
+      ],
+      "description": "Industry vertical"
+    },
+    "use_case": {
+      "type": "string",
+      "description": "Intended use case"
+    },
+    "estimated_users": {
+      "type": "number",
+      "description": "Estimated number of users"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "New",
+        "Shared",
+        "Accepted",
+        "Rejected",
+        "Converted",
+        "Lost"
+      ],
+      "default": "New"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "GoCanvas",
+        "Partner",
+        "Inbound",
+        "Event",
+        "Referral"
+      ],
+      "description": "Lead source"
+    },
+    "assigned_partner_id": {
+      "type": "string",
+      "description": "Assigned partner organization ID"
+    },
+    "assigned_partner_name": {
+      "type": "string",
+      "description": "Assigned partner name"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tags for categorization"
+    }
+  },
+  "required": [
+    "company_name",
+    "contact_name",
+    "contact_email"
+  ]
+}

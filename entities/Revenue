@@ -1,0 +1,67 @@
+{
+  "name": "Revenue",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "description": "Related deal ID"
+    },
+    "partner_id": {
+      "type": "string"
+    },
+    "partner_name": {
+      "type": "string"
+    },
+    "company_name": {
+      "type": "string",
+      "description": "Customer company name"
+    },
+    "arr": {
+      "type": "number",
+      "description": "Annual recurring revenue"
+    },
+    "new_license_split": {
+      "type": "number",
+      "description": "Partner new license split %"
+    },
+    "renewal_split": {
+      "type": "number",
+      "description": "Partner renewal split %"
+    },
+    "partner_earnings": {
+      "type": "number",
+      "description": "Calculated partner earnings"
+    },
+    "revenue_type": {
+      "type": "string",
+      "enum": [
+        "New",
+        "Renewal",
+        "Expansion"
+      ],
+      "default": "New"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "renewal_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Churned",
+        "Pending Renewal"
+      ],
+      "default": "Active"
+    }
+  },
+  "required": [
+    "deal_id",
+    "partner_id",
+    "arr"
+  ]
+}

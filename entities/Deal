@@ -1,0 +1,140 @@
+{
+  "name": "Deal",
+  "type": "object",
+  "properties": {
+    "company_name": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "contact_name": {
+      "type": "string",
+      "description": "Primary contact"
+    },
+    "contact_email": {
+      "type": "string",
+      "description": "Contact email"
+    },
+    "use_case": {
+      "type": "string",
+      "description": "Use case description"
+    },
+    "industry_vertical": {
+      "type": "string",
+      "enum": [
+        "Construction",
+        "Healthcare",
+        "Government",
+        "Retail",
+        "Aviation",
+        "Other"
+      ]
+    },
+    "estimated_users": {
+      "type": "number",
+      "description": "Estimated user count"
+    },
+    "arr_estimate": {
+      "type": "number",
+      "description": "Estimated ARR in dollars"
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "Registered",
+        "Qualified",
+        "Demo Scheduled",
+        "Proposal",
+        "Negotiation",
+        "Closed Won",
+        "Closed Lost"
+      ],
+      "default": "Registered"
+    },
+    "close_probability": {
+      "type": "number",
+      "description": "Close probability percentage"
+    },
+    "expected_close_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Expected close date"
+    },
+    "partner_id": {
+      "type": "string",
+      "description": "Partner organization ID"
+    },
+    "partner_name": {
+      "type": "string",
+      "description": "Partner name"
+    },
+    "lead_id": {
+      "type": "string",
+      "description": "Related lead ID"
+    },
+    "new_license_split": {
+      "type": "number",
+      "description": "Partner split on new license %"
+    },
+    "renewal_split": {
+      "type": "number",
+      "description": "Partner split on renewals %"
+    },
+    "approval_status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Approved",
+        "Rejected"
+      ],
+      "default": "Pending"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "salesforce_account_id": {
+      "type": "string",
+      "description": "Salesforce ID18 - unique account identifier used for deduplication on import"
+    },
+    "forecast_category": {
+      "type": "string",
+      "description": "Salesforce forecast category (e.g. Commit, Best Case, Pipeline)"
+    },
+    "forecast_bucket": {
+      "type": "string",
+      "description": "Salesforce forecast bucket / product line"
+    },
+    "billing_state": {
+      "type": "string",
+      "description": "Billing state/province"
+    },
+    "account_owner": {
+      "type": "string",
+      "description": "Salesforce account owner"
+    },
+    "total_revenue": {
+      "type": "number",
+      "description": "Total split revenue (converted USD) summed across all line items"
+    },
+    "total_margin": {
+      "type": "number",
+      "description": "Total split margin (converted USD) summed across all line items"
+    },
+    "quantity": {
+      "type": "number",
+      "description": "Total quantity"
+    },
+    "customer_classification": {
+      "type": "string",
+      "description": "Master customer classification (e.g. Active Customer, Prospect)"
+    },
+    "opportunity_name": {
+      "type": "string",
+      "description": "Salesforce opportunity name"
+    }
+  },
+  "required": [
+    "company_name",
+    "use_case",
+    "industry_vertical"
+  ]
+}

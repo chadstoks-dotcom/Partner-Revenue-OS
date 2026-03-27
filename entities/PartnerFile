@@ -1,0 +1,45 @@
+{
+  "name": "PartnerFile",
+  "type": "object",
+  "properties": {
+    "partner_id": {
+      "type": "string"
+    },
+    "partner_name": {
+      "type": "string"
+    },
+    "file_name": {
+      "type": "string"
+    },
+    "file_url": {
+      "type": "string"
+    },
+    "file_type": {
+      "type": "string",
+      "enum": [
+        "Customer File",
+        "Deal Documentation",
+        "Contract",
+        "Proposal",
+        "Other"
+      ],
+      "default": "Other"
+    },
+    "deal_id": {
+      "type": "string",
+      "description": "Related deal if applicable"
+    },
+    "description": {
+      "type": "string"
+    },
+    "folder": {
+      "type": "string",
+      "default": "General"
+    }
+  },
+  "required": [
+    "partner_id",
+    "file_name",
+    "file_url"
+  ]
+}

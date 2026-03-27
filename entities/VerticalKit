@@ -1,0 +1,76 @@
+{
+  "name": "VerticalKit",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Kit name"
+    },
+    "industry": {
+      "type": "string",
+      "enum": [
+        "Construction",
+        "Healthcare",
+        "Government",
+        "Retail",
+        "Aviation"
+      ],
+      "description": "Target industry"
+    },
+    "description": {
+      "type": "string"
+    },
+    "email_templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "subject": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "case_study_urls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pitch_deck_url": {
+      "type": "string"
+    },
+    "demo_messaging": {
+      "type": "string"
+    },
+    "roi_positioning": {
+      "type": "string"
+    },
+    "key_features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "target_personas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "is_published": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "name",
+    "industry"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "ContentItem",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Content title"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "Case Study",
+        "Sales Kit",
+        "Pitch Deck",
+        "Email Template",
+        "Training",
+        "Webinar",
+        "Documentation"
+      ],
+      "description": "Content type"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "General",
+        "Construction",
+        "Healthcare",
+        "Government",
+        "Retail",
+        "Aviation"
+      ],
+      "default": "General"
+    },
+    "description": {
+      "type": "string"
+    },
+    "file_url": {
+      "type": "string"
+    },
+    "thumbnail_url": {
+      "type": "string"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "download_count": {
+      "type": "number",
+      "default": 0
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "title",
+    "type"
+  ]
+}

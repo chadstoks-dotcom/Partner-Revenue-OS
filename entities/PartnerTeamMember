@@ -1,0 +1,47 @@
+{
+  "name": "PartnerTeamMember",
+  "type": "object",
+  "properties": {
+    "partner_id": {
+      "type": "string",
+      "description": "Partner organization ID"
+    },
+    "partner_name": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "description": "Team member name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "Sales",
+        "Technical",
+        "Marketing",
+        "Executive"
+      ],
+      "default": "Sales"
+    },
+    "region": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "is_primary": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "partner_id",
+    "name",
+    "email",
+    "role"
+  ]
+}

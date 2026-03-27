@@ -1,0 +1,85 @@
+{
+  "name": "Partner",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Partner organization name"
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "Registered",
+        "Silver",
+        "Gold",
+        "Platinum"
+      ],
+      "default": "Registered"
+    },
+    "primary_contact_name": {
+      "type": "string"
+    },
+    "primary_contact_email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string"
+    },
+    "default_new_license_split": {
+      "type": "number",
+      "description": "Default new license split %",
+      "default": 20
+    },
+    "default_renewal_split": {
+      "type": "number",
+      "description": "Default renewal split %",
+      "default": 15
+    },
+    "total_arr": {
+      "type": "number",
+      "description": "Total ARR generated",
+      "default": 0
+    },
+    "active_deals": {
+      "type": "number",
+      "default": 0
+    },
+    "gocanvas_contact_name": {
+      "type": "string",
+      "description": "Assigned GoCanvas contact"
+    },
+    "gocanvas_contact_email": {
+      "type": "string"
+    },
+    "certification_score": {
+      "type": "number",
+      "description": "Certification score 0-100",
+      "default": 0
+    },
+    "specializations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Industry specializations"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Inactive",
+        "Pending"
+      ],
+      "default": "Active"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}
